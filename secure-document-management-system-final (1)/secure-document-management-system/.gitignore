@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+database/*.sqlite3
+storage/*
+!storage/.gitkeep
+
+# Local secrets and generated instance configuration
+instance/
